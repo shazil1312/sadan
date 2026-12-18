@@ -1,14 +1,16 @@
-* {
-      box-sizing: border-box;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f7f9fc;
-      color: #333;
-      scroll-behavior: smooth;
-    }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: #f7f9fc;
+  color: #333;
+  overflow-x: hidden;
+}
 
     a {
       color: #004080;
@@ -68,7 +70,7 @@
     section.about {
       position: relative;
       height: 400px;
-      color: white;
+      color: black;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -77,7 +79,7 @@
       border-radius: 8px;
       overflow: hidden;
       margin-bottom: 40px;
-      background: url(sk.jpg);
+      background: url(sk.jpg) no-repeat center center/cover;
     }
 
     section.about::before {
@@ -277,4 +279,3 @@
         font-size: 1rem;
       }
     }
-
