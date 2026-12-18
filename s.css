@@ -77,6 +77,7 @@
       border-radius: 8px;
       overflow: hidden;
       margin-bottom: 40px;
+      background: url(sk.jpg);
     }
 
     section.about::before {
